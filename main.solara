@@ -1,0 +1,26 @@
+clear
+show "Loading custom user-built application..."
+
+// 1. Der Klick-Effekt
+def alert_triggered()
+    Message("Custom Alert", "You built this entire interface yourself!")
+end
+
+// 2. Das Fenster komplett selbst erschaffen und in einer Variable speichern
+store my_app = Window()
+my_app.title("100% Selfmade App")
+my_app.geometry("400x200")
+
+// 3. Den Text komplett selbst anlegen und in das Fenster packen
+store my_text = Label(my_app, text="This is not automated anymore!", font=("Arial", 12))
+my_text.pack(pady=10)
+
+// 4. Den Button selbst erstellen und mit der Klick-Aktion verknüpfen
+store my_button = Button(my_app, text="Execute Selfmade Function", command=alert_triggered, bg="lightpink")
+my_button.pack(pady=10)
+
+// 5. Die App-Schleife selbst starten
+my_app.mainloop()
+
+show "App closed."
+pause
