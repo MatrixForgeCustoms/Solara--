@@ -137,4 +137,4 @@ To make all 10 Solara files run instantly via **double-click** directly from you
 Now, simply double-click any `.solara` file anywhere on your computer to execute your software flawlessly!
 
 ---
-*Disclaimer: Solara-- is an educational software environment meant for learning compiler design, automation architectures, and UI building.*
+*Disclaimer: Solara-- is an educational software environment meant for learning compiler design, automation architectures, and UI building and the logo is an extension you can get it by me on discord: chief_sukuna.*
