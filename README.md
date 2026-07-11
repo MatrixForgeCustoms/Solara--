@@ -127,7 +127,7 @@ To make all 10 Solara files run instantly via **double-click** directly from you
    ```
 4. Set the official galaxy logo icon:
    ```cmd
-   reg add "HKEY_CLASSES_ROOT\SolaraScript\DefaultIcon" /ve /t REG_SZ /d "C:\Users\pkopp\logo.ico,0" /f
+   reg add "HKEY_CLASSES_ROOT\SolaraScript\DefaultIcon" /ve /t REG_SZ /d "C:\Users\{your_folder_where_main_and_python_is_stored}\logo.ico,0" /f
    ```
 5. Refresh the Windows explorer icon cache:
    ```cmd
