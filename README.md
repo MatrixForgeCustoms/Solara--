@@ -123,7 +123,7 @@ To make all 10 Solara files run instantly via **double-click** directly from you
    ```
 3. Link the extensions globally to your `solara.py` engine (replace the path with your actual location):
    ```cmd
-   ftype SolaraScript=python "C:\Users\pkopp\solara.py" "%1" %*
+   ftype SolaraScript=python "C:\Users\{your_folder_where_main_and_python_is_stored}\solara.py" "%1" %*
    ```
 4. Set the official galaxy logo icon:
    ```cmd
